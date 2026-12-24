@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Gmini_vx</string>
+    <string name="splash_subtitle">دستیار هوشمند و تبدیل صوت به متن</string>
+    <string name="preview_title">پیش‌نمایش HTML</string>
+    <string name="close">بستن</string>
+    <string name="confirm_exit_title">خروج از برنامه</string>
+    <string name="confirm_exit_busy">یک عملیات در حال اجرا است. اگر خارج شوید ممکن است متوقف شود. خارج می‌شوید؟</string>
+    <string name="cancel">انصراف</string>
+    <string name="exit">خروج</string>
+    <string name="ok">تأیید</string>
+    <string name="copied_to_clipboard">کپی شد</string>
+    <string name="file_saved">فایل ذخیره شد: %1$s</string>
+    <string name="file_save_error">خطا در ذخیره فایل</string>
+    <string name="telegram_open_error">باز کردن تلگرام انجام نشد</string>
+    <string name="download_share">اشتراک‌گذاری</string>
+</resources>

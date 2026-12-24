@@ -1,0 +1,6 @@
+{
+  "name": "Gmini_vx",
+  "description": "دستیار هوشمند Gmini_vx برای چت با Gemini و تبدیل صوت به متن با پشتیبانی از چند کلید API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
